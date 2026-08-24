@@ -5,3 +5,495 @@ E004,Claims Fraud Review,5
 E005,Claims Fraud Review,5
 E006,Customer Portal Revamp,4
 E007,Customer Portal Revamp,5
+E009,Automated Policy Renewal System,2
+E009,Cloud Infrastructure Migration,5
+E009,Customer Mobile App V2,4
+E010,Automated Policy Renewal System,5
+E011,Enterprise Data Lakehouse,4
+E011,Churn Prediction Model,3
+E011,Customer Mobile App V2,5
+E012,Customer Portal Revamp,5
+E013,Actuarial Pricing Engine,3
+E013,Core Banking Integration API,4
+E013,Regulatory Risk Compliance Platform,4
+E014,Enterprise Data Lakehouse,2
+E014,Automated Policy Renewal System,3
+E014,Regulatory Risk Compliance Platform,2
+E015,Core Banking Integration API,4
+E015,Actuarial Pricing Engine,4
+E016,Real-Time Underwriting Engine,5
+E016,Core Banking Integration API,4
+E016,Automated Claims Intake,2
+E017,AI-Powered Agent Assistant,5
+E017,Cybersecurity Threat Monitoring,5
+E018,Automated Claims Intake,3
+E018,Enterprise Data Lakehouse,4
+E019,Operational Workflow Automation,3
+E020,Core Banking Integration API,4
+E021,Automated Claims Intake,3
+E022,Operational Workflow Automation,4
+E023,Cybersecurity Threat Monitoring,2
+E024,Cybersecurity Threat Monitoring,4
+E024,Customer Mobile App V2,2
+E025,Core Banking Integration API,4
+E025,Real-Time Underwriting Engine,5
+E025,Customer Mobile App V2,3
+E026,AI-Powered Agent Assistant,5
+E026,Enterprise Data Lakehouse,3
+E027,Regulatory Risk Compliance Platform,3
+E027,Automated Claims Intake,2
+E027,AI-Powered Agent Assistant,5
+E028,Automated Policy Renewal System,5
+E029,Automated Policy Renewal System,2
+E029,Customer Portal Revamp,3
+E029,Claims Fraud Review,3
+E030,Real-Time Underwriting Engine,5
+E030,Actuarial Pricing Engine,4
+E030,Regulatory Risk Compliance Platform,5
+E031,Regulatory Risk Compliance Platform,2
+E031,Claims Fraud Review,3
+E031,Automated Policy Renewal System,5
+E032,Automated Claims Intake,3
+E032,Customer Mobile App V2,5
+E033,Real-Time Underwriting Engine,2
+E033,Claims Fraud Review,4
+E033,Enterprise Data Lakehouse,4
+E034,Core Banking Integration API,5
+E034,AI-Powered Agent Assistant,2
+E035,Cloud Infrastructure Migration,2
+E036,Regulatory Risk Compliance Platform,5
+E036,Claims Fraud Review,2
+E037,Real-Time Underwriting Engine,3
+E037,Actuarial Pricing Engine,2
+E037,Customer Mobile App V2,5
+E038,AI-Powered Agent Assistant,3
+E038,Operational Workflow Automation,3
+E039,Churn Prediction Model,4
+E040,Cloud Infrastructure Migration,2
+E040,Automated Claims Intake,5
+E040,Customer Portal Revamp,5
+E041,Claims Fraud Review,5
+E042,Cybersecurity Threat Monitoring,3
+E043,Core Banking Integration API,5
+E043,Operational Workflow Automation,3
+E044,Automated Claims Intake,4
+E044,Actuarial Pricing Engine,3
+E044,Real-Time Underwriting Engine,2
+E045,Cybersecurity Threat Monitoring,3
+E046,Claims Fraud Review,2
+E046,AI-Powered Agent Assistant,5
+E047,Real-Time Underwriting Engine,3
+E047,Churn Prediction Model,2
+E048,Claims Fraud Review,5
+E048,Cloud Infrastructure Migration,4
+E049,Regulatory Risk Compliance Platform,5
+E049,Real-Time Underwriting Engine,4
+E049,Enterprise Data Lakehouse,3
+E050,Core Banking Integration API,4
+E050,Churn Prediction Model,2
+E050,Regulatory Risk Compliance Platform,5
+E051,AI-Powered Agent Assistant,3
+E051,Churn Prediction Model,5
+E051,Automated Policy Renewal System,3
+E052,Actuarial Pricing Engine,2
+E053,Automated Claims Intake,3
+E053,Customer Mobile App V2,4
+E053,Claims Fraud Review,2
+E054,Cybersecurity Threat Monitoring,5
+E055,Enterprise Data Lakehouse,5
+E055,Customer Mobile App V2,5
+E056,Customer Mobile App V2,5
+E057,Cloud Infrastructure Migration,5
+E057,Automated Policy Renewal System,4
+E057,Regulatory Risk Compliance Platform,2
+E058,Automated Policy Renewal System,5
+E058,Actuarial Pricing Engine,3
+E058,Automated Claims Intake,5
+E059,Cloud Infrastructure Migration,5
+E059,Churn Prediction Model,2
+E059,Core Banking Integration API,5
+E060,Operational Workflow Automation,5
+E061,Claims Fraud Review,4
+E061,Core Banking Integration API,3
+E062,AI-Powered Agent Assistant,3
+E063,Cloud Infrastructure Migration,5
+E063,Automated Policy Renewal System,5
+E063,Customer Mobile App V2,3
+E064,Customer Mobile App V2,2
+E064,Automated Policy Renewal System,3
+E064,Actuarial Pricing Engine,4
+E065,AI-Powered Agent Assistant,5
+E066,Cybersecurity Threat Monitoring,4
+E066,Real-Time Underwriting Engine,5
+E066,Automated Claims Intake,2
+E067,Actuarial Pricing Engine,3
+E067,Customer Portal Revamp,3
+E067,Enterprise Data Lakehouse,2
+E068,Enterprise Data Lakehouse,5
+E069,Real-Time Underwriting Engine,4
+E069,Actuarial Pricing Engine,2
+E069,Operational Workflow Automation,5
+E070,Enterprise Data Lakehouse,4
+E070,Cybersecurity Threat Monitoring,2
+E071,Actuarial Pricing Engine,2
+E071,Enterprise Data Lakehouse,5
+E071,Claims Fraud Review,4
+E072,Core Banking Integration API,4
+E073,Real-Time Underwriting Engine,5
+E074,Core Banking Integration API,5
+E074,Automated Policy Renewal System,4
+E074,Real-Time Underwriting Engine,2
+E075,Cybersecurity Threat Monitoring,4
+E075,Churn Prediction Model,5
+E076,Regulatory Risk Compliance Platform,5
+E076,Automated Claims Intake,5
+E077,Core Banking Integration API,5
+E077,Automated Claims Intake,5
+E077,Automated Policy Renewal System,5
+E078,Enterprise Data Lakehouse,4
+E078,Automated Claims Intake,5
+E078,Real-Time Underwriting Engine,2
+E079,Automated Policy Renewal System,4
+E079,Cloud Infrastructure Migration,5
+E079,Regulatory Risk Compliance Platform,4
+E080,Operational Workflow Automation,5
+E081,Core Banking Integration API,5
+E081,Cloud Infrastructure Migration,4
+E082,Cybersecurity Threat Monitoring,4
+E082,AI-Powered Agent Assistant,4
+E083,Claims Fraud Review,5
+E084,Automated Policy Renewal System,4
+E084,Operational Workflow Automation,4
+E085,Automated Policy Renewal System,3
+E085,Customer Portal Revamp,3
+E086,Customer Mobile App V2,5
+E086,Real-Time Underwriting Engine,3
+E087,Core Banking Integration API,4
+E088,Actuarial Pricing Engine,3
+E089,Cybersecurity Threat Monitoring,5
+E090,Cybersecurity Threat Monitoring,5
+E091,Cybersecurity Threat Monitoring,2
+E091,Enterprise Data Lakehouse,3
+E091,Churn Prediction Model,5
+E092,Real-Time Underwriting Engine,2
+E092,Customer Mobile App V2,4
+E092,Churn Prediction Model,5
+E093,Cybersecurity Threat Monitoring,3
+E093,Customer Portal Revamp,5
+E094,Customer Mobile App V2,5
+E094,Churn Prediction Model,5
+E095,Customer Mobile App V2,4
+E095,Core Banking Integration API,4
+E095,Claims Fraud Review,2
+E096,Real-Time Underwriting Engine,2
+E096,Automated Claims Intake,4
+E096,Automated Policy Renewal System,2
+E097,Automated Claims Intake,4
+E097,Customer Portal Revamp,4
+E097,Operational Workflow Automation,2
+E098,Core Banking Integration API,3
+E099,Automated Policy Renewal System,5
+E100,AI-Powered Agent Assistant,5
+E100,Churn Prediction Model,4
+E100,Customer Mobile App V2,4
+E101,Customer Portal Revamp,4
+E101,Cybersecurity Threat Monitoring,5
+E101,Operational Workflow Automation,2
+E102,Automated Policy Renewal System,2
+E102,Claims Fraud Review,5
+E103,Customer Portal Revamp,4
+E104,Operational Workflow Automation,3
+E104,Automated Claims Intake,3
+E104,Enterprise Data Lakehouse,5
+E105,Core Banking Integration API,5
+E105,Actuarial Pricing Engine,2
+E105,Regulatory Risk Compliance Platform,5
+E106,Actuarial Pricing Engine,4
+E106,Customer Mobile App V2,4
+E107,Regulatory Risk Compliance Platform,4
+E108,Cybersecurity Threat Monitoring,5
+E109,Real-Time Underwriting Engine,3
+E109,Core Banking Integration API,3
+E109,Automated Claims Intake,5
+E110,Real-Time Underwriting Engine,5
+E110,Customer Mobile App V2,2
+E111,Customer Portal Revamp,3
+E111,Automated Claims Intake,2
+E112,Regulatory Risk Compliance Platform,3
+E112,Enterprise Data Lakehouse,3
+E113,Churn Prediction Model,5
+E114,Customer Portal Revamp,2
+E114,Claims Fraud Review,2
+E115,Claims Fraud Review,4
+E115,Automated Policy Renewal System,3
+E116,Automated Policy Renewal System,4
+E117,Claims Fraud Review,2
+E117,Cybersecurity Threat Monitoring,3
+E117,Regulatory Risk Compliance Platform,4
+E118,Automated Policy Renewal System,4
+E119,Automated Claims Intake,2
+E119,Cybersecurity Threat Monitoring,3
+E120,Core Banking Integration API,2
+E121,Core Banking Integration API,5
+E121,Churn Prediction Model,5
+E121,Regulatory Risk Compliance Platform,5
+E122,Claims Fraud Review,3
+E122,Churn Prediction Model,4
+E123,Core Banking Integration API,5
+E123,Operational Workflow Automation,5
+E124,AI-Powered Agent Assistant,2
+E124,Automated Policy Renewal System,3
+E124,Automated Claims Intake,2
+E125,Automated Claims Intake,4
+E126,Regulatory Risk Compliance Platform,4
+E126,Actuarial Pricing Engine,3
+E127,Churn Prediction Model,4
+E128,Customer Portal Revamp,5
+E129,Automated Policy Renewal System,3
+E130,Core Banking Integration API,3
+E130,Churn Prediction Model,5
+E131,Automated Policy Renewal System,3
+E132,Cloud Infrastructure Migration,4
+E132,Automated Policy Renewal System,3
+E132,Customer Mobile App V2,2
+E133,Enterprise Data Lakehouse,2
+E133,Real-Time Underwriting Engine,3
+E134,Actuarial Pricing Engine,4
+E135,Actuarial Pricing Engine,2
+E135,Automated Policy Renewal System,5
+E136,Actuarial Pricing Engine,3
+E136,Cloud Infrastructure Migration,2
+E136,Customer Portal Revamp,4
+E137,Real-Time Underwriting Engine,2
+E138,Churn Prediction Model,2
+E138,AI-Powered Agent Assistant,2
+E138,Cloud Infrastructure Migration,4
+E139,Regulatory Risk Compliance Platform,3
+E139,Claims Fraud Review,2
+E139,Churn Prediction Model,2
+E140,AI-Powered Agent Assistant,3
+E141,Actuarial Pricing Engine,3
+E142,Core Banking Integration API,3
+E143,Real-Time Underwriting Engine,4
+E144,Churn Prediction Model,3
+E144,Cloud Infrastructure Migration,2
+E145,Cybersecurity Threat Monitoring,4
+E146,AI-Powered Agent Assistant,3
+E146,Operational Workflow Automation,3
+E146,Actuarial Pricing Engine,5
+E147,Customer Portal Revamp,4
+E147,Enterprise Data Lakehouse,4
+E147,Real-Time Underwriting Engine,5
+E148,Enterprise Data Lakehouse,4
+E148,Cloud Infrastructure Migration,4
+E148,Regulatory Risk Compliance Platform,5
+E149,Regulatory Risk Compliance Platform,2
+E149,Customer Portal Revamp,4
+E149,Operational Workflow Automation,5
+E150,AI-Powered Agent Assistant,3
+E151,Cloud Infrastructure Migration,2
+E152,Core Banking Integration API,5
+E153,Automated Claims Intake,3
+E153,Customer Mobile App V2,2
+E154,Regulatory Risk Compliance Platform,4
+E154,Customer Portal Revamp,5
+E155,Claims Fraud Review,2
+E155,Cloud Infrastructure Migration,5
+E155,Automated Claims Intake,4
+E156,Regulatory Risk Compliance Platform,4
+E156,Core Banking Integration API,2
+E157,Cybersecurity Threat Monitoring,5
+E158,Cloud Infrastructure Migration,2
+E158,Actuarial Pricing Engine,3
+E158,Customer Mobile App V2,2
+E159,Real-Time Underwriting Engine,3
+E160,Automated Claims Intake,4
+E160,Customer Mobile App V2,3
+E160,Claims Fraud Review,4
+E161,Core Banking Integration API,3
+E162,Regulatory Risk Compliance Platform,4
+E162,Operational Workflow Automation,4
+E163,Churn Prediction Model,5
+E163,Operational Workflow Automation,5
+E164,Automated Claims Intake,4
+E164,Enterprise Data Lakehouse,4
+E165,Operational Workflow Automation,2
+E166,Enterprise Data Lakehouse,4
+E166,Regulatory Risk Compliance Platform,4
+E166,Cybersecurity Threat Monitoring,3
+E167,Customer Mobile App V2,3
+E167,Enterprise Data Lakehouse,3
+E167,Regulatory Risk Compliance Platform,4
+E168,Actuarial Pricing Engine,2
+E168,Customer Mobile App V2,3
+E169,Core Banking Integration API,2
+E170,Enterprise Data Lakehouse,2
+E170,Automated Policy Renewal System,5
+E171,AI-Powered Agent Assistant,4
+E172,Cloud Infrastructure Migration,5
+E172,Enterprise Data Lakehouse,2
+E173,Customer Mobile App V2,2
+E173,Customer Portal Revamp,2
+E174,Operational Workflow Automation,4
+E175,Customer Portal Revamp,2
+E175,Automated Claims Intake,2
+E175,Customer Mobile App V2,3
+E176,Core Banking Integration API,5
+E176,Automated Policy Renewal System,5
+E177,Customer Mobile App V2,3
+E177,Claims Fraud Review,2
+E177,Churn Prediction Model,4
+E178,Operational Workflow Automation,2
+E178,Regulatory Risk Compliance Platform,5
+E179,AI-Powered Agent Assistant,5
+E179,Customer Mobile App V2,5
+E180,Operational Workflow Automation,3
+E180,Claims Fraud Review,2
+E180,AI-Powered Agent Assistant,5
+E181,Automated Policy Renewal System,4
+E181,Customer Mobile App V2,2
+E182,Regulatory Risk Compliance Platform,5
+E182,Cybersecurity Threat Monitoring,2
+E183,Real-Time Underwriting Engine,4
+E183,AI-Powered Agent Assistant,4
+E183,Customer Portal Revamp,2
+E184,Real-Time Underwriting Engine,5
+E184,Actuarial Pricing Engine,3
+E185,Customer Mobile App V2,4
+E185,Automated Policy Renewal System,3
+E185,Actuarial Pricing Engine,4
+E186,Cloud Infrastructure Migration,2
+E187,Claims Fraud Review,3
+E187,Customer Portal Revamp,5
+E187,Actuarial Pricing Engine,2
+E188,Enterprise Data Lakehouse,4
+E188,Core Banking Integration API,2
+E189,Customer Mobile App V2,3
+E189,Cybersecurity Threat Monitoring,4
+E190,AI-Powered Agent Assistant,5
+E190,Automated Policy Renewal System,2
+E190,Enterprise Data Lakehouse,3
+E191,Actuarial Pricing Engine,4
+E192,Automated Claims Intake,5
+E193,Automated Policy Renewal System,5
+E193,Cloud Infrastructure Migration,5
+E194,Customer Portal Revamp,5
+E195,Customer Mobile App V2,5
+E195,Actuarial Pricing Engine,3
+E196,Churn Prediction Model,5
+E196,Cybersecurity Threat Monitoring,4
+E196,Core Banking Integration API,3
+E197,Actuarial Pricing Engine,2
+E197,Real-Time Underwriting Engine,3
+E197,Cybersecurity Threat Monitoring,2
+E198,Churn Prediction Model,4
+E198,Enterprise Data Lakehouse,3
+E199,Cloud Infrastructure Migration,2
+E199,Operational Workflow Automation,3
+E200,Cybersecurity Threat Monitoring,5
+E201,Customer Portal Revamp,5
+E202,Regulatory Risk Compliance Platform,3
+E202,Customer Portal Revamp,2
+E203,Automated Policy Renewal System,3
+E203,Automated Claims Intake,2
+E204,Customer Portal Revamp,3
+E205,Customer Mobile App V2,2
+E205,Actuarial Pricing Engine,2
+E206,AI-Powered Agent Assistant,5
+E206,Cybersecurity Threat Monitoring,2
+E207,Cloud Infrastructure Migration,2
+E207,Operational Workflow Automation,5
+E208,Regulatory Risk Compliance Platform,3
+E208,Automated Policy Renewal System,2
+E209,Churn Prediction Model,5
+E210,Cybersecurity Threat Monitoring,2
+E210,Enterprise Data Lakehouse,2
+E211,Churn Prediction Model,5
+E211,Operational Workflow Automation,2
+E211,Cloud Infrastructure Migration,3
+E212,Cloud Infrastructure Migration,2
+E213,Customer Portal Revamp,2
+E213,Cloud Infrastructure Migration,5
+E213,Churn Prediction Model,2
+E214,Operational Workflow Automation,4
+E214,Customer Mobile App V2,3
+E215,Operational Workflow Automation,4
+E215,Cloud Infrastructure Migration,2
+E216,Automated Claims Intake,2
+E217,Automated Policy Renewal System,3
+E218,Cloud Infrastructure Migration,3
+E218,Actuarial Pricing Engine,3
+E218,Automated Policy Renewal System,4
+E219,Customer Mobile App V2,4
+E219,Automated Claims Intake,4
+E220,Cloud Infrastructure Migration,4
+E220,Enterprise Data Lakehouse,5
+E220,Automated Claims Intake,5
+E221,Cybersecurity Threat Monitoring,5
+E221,Automated Claims Intake,5
+E222,Actuarial Pricing Engine,4
+E222,Customer Portal Revamp,3
+E222,Operational Workflow Automation,2
+E223,Actuarial Pricing Engine,3
+E223,Claims Fraud Review,2
+E224,Automated Policy Renewal System,2
+E224,Claims Fraud Review,4
+E224,Churn Prediction Model,3
+E225,Customer Portal Revamp,4
+E226,Core Banking Integration API,4
+E226,Cloud Infrastructure Migration,2
+E226,Customer Portal Revamp,5
+E227,Operational Workflow Automation,2
+E227,Automated Policy Renewal System,2
+E227,Customer Portal Revamp,4
+E228,Real-Time Underwriting Engine,5
+E229,Cybersecurity Threat Monitoring,4
+E230,Automated Policy Renewal System,4
+E230,Automated Claims Intake,3
+E230,Operational Workflow Automation,2
+E231,Claims Fraud Review,5
+E231,Customer Portal Revamp,4
+E232,Real-Time Underwriting Engine,5
+E232,Automated Policy Renewal System,2
+E233,Enterprise Data Lakehouse,4
+E233,Cybersecurity Threat Monitoring,4
+E233,Claims Fraud Review,5
+E234,Customer Portal Revamp,3
+E234,Actuarial Pricing Engine,3
+E235,Automated Claims Intake,5
+E235,Operational Workflow Automation,3
+E235,Churn Prediction Model,5
+E236,Customer Mobile App V2,4
+E236,Enterprise Data Lakehouse,2
+E236,Churn Prediction Model,4
+E237,Customer Portal Revamp,4
+E237,Operational Workflow Automation,3
+E238,Churn Prediction Model,3
+E239,Real-Time Underwriting Engine,2
+E239,Core Banking Integration API,5
+E239,Churn Prediction Model,2
+E240,Automated Claims Intake,4
+E240,Customer Mobile App V2,2
+E240,Operational Workflow Automation,4
+E241,Regulatory Risk Compliance Platform,2
+E242,Enterprise Data Lakehouse,5
+E242,Core Banking Integration API,3
+E243,Regulatory Risk Compliance Platform,2
+E243,Churn Prediction Model,2
+E243,Cybersecurity Threat Monitoring,2
+E244,Real-Time Underwriting Engine,4
+E245,Customer Mobile App V2,3
+E245,Cybersecurity Threat Monitoring,2
+E246,Actuarial Pricing Engine,3
+E246,Regulatory Risk Compliance Platform,3
+E246,Operational Workflow Automation,3
+E247,Enterprise Data Lakehouse,3
+E247,Customer Mobile App V2,3
+E248,Actuarial Pricing Engine,2
+E248,AI-Powered Agent Assistant,2
+E249,Enterprise Data Lakehouse,5
+E249,Cybersecurity Threat Monitoring,4
+E249,Customer Mobile App V2,3
+E250,Automated Policy Renewal System,2
+E250,Actuarial Pricing Engine,3
+E250,Cybersecurity Threat Monitoring,4

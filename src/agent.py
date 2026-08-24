@@ -7,7 +7,9 @@ from src.prompts import DEPT_CYPHER_PROMPT, UPSKILL_PROMPT, SYNTHESIS_PROMPT
 from src.config import CONFIDENCE_THRESHOLD
 
 
-def execute_cypher(driver, query: str, params: dict | None = None):
+from typing import Optional
+
+def execute_cypher(driver, query: str, params: Optional[dict] = None):
     with driver.session() as session:
         result = session.run(query, params or {})
         return [record.data() for record in result]

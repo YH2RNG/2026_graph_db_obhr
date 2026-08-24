@@ -7,3 +7,245 @@ E005,Elena Petrova,Senior Underwriter,0.3,Underwriting
 E006,Farid Hassan,Backend Engineer,0.7,Engineering
 E007,Grace Lim,Full Stack Engineer,0.9,Engineering
 E008,Hassan Ali,Junior Data Analyst,1.0,Analytics
+E009,Grace Taylor,Cloud Engineer,0.7,DevOps
+E010,Sam Tan,Cloud Engineer,0.7,DevOps
+E011,Sophie Nunez,Actuarial Analyst,1.0,Actuarial
+E012,Laura Hassan,Underwriting Analyst,1.0,Underwriting
+E013,Alice Patel,Compliance Officer,0.2,Risk Management
+E014,Lucas Kumar,Risk Manager,0.6,Risk Management
+E015,Omar Brown,Operations Manager,0.2,Operations
+E016,Sam Lim,Product Manager,0.3,Product
+E017,David Wong,Senior Underwriter,0.4,Underwriting
+E018,Suresh Ford,Fraud Investigator,0.6,Claims
+E019,Grace Patel,SRE,0.3,DevOps
+E020,Quinn Osei,Underwriting Analyst,0.8,Underwriting
+E021,Farid Smith,Senior Claims Specialist,0.2,Claims
+E022,Rachel Patel,Senior Underwriter,0.9,Underwriting
+E023,Nina Miller,DevOps Specialist,0.4,DevOps
+E024,Lucas Ali,Product Manager,0.4,Product
+E025,Suresh Sharma,Security Analyst,0.8,Cybersecurity
+E026,Alice Lim,Security Analyst,0.4,Cybersecurity
+E027,Sophie Tan,Data Engineer,0.8,Engineering
+E028,Carla Chen,Product Owner,0.5,Product
+E029,Isaac Lim,Penetration Tester,0.3,Cybersecurity
+E030,Wei Petrova,Full Stack Engineer,0.7,Engineering
+E031,Carla Chen,Principal Architect,1.0,Engineering
+E032,Carla Chen,Product Owner,0.4,Product
+E033,Nina Lim,IAM Engineer,0.5,Cybersecurity
+E034,Julia Sharma,Data Engineer,0.5,Engineering
+E035,David Petrova,Process Engineer,0.5,Operations
+E036,Kenji Osei,Process Engineer,0.8,Operations
+E037,Brian Smith,Security Analyst,0.9,Cybersecurity
+E038,Laura Patel,Senior Claims Specialist,0.9,Claims
+E039,Wei Lim,Junior Data Scientist,0.4,Analytics
+E040,Lucas Taylor,IAM Engineer,0.2,Cybersecurity
+E041,Hassan Zhang,Product Manager,0.3,Product
+E042,Laura Johnson,Actuarial Analyst,0.5,Actuarial
+E043,Quinn Taylor,Business Analyst,0.8,Operations
+E044,Elena Kumar,Cloud Engineer,0.4,DevOps
+E045,Brian Ford,Pricing Manager,0.4,Actuarial
+E046,Alice Chen,Backend Engineer,0.6,Engineering
+E047,Farid Osei,Process Engineer,0.5,Operations
+E048,Quinn Hassan,Cloud Engineer,0.7,DevOps
+E049,Farid Tan,Junior Data Scientist,0.5,Analytics
+E050,Farid Miller,Full Stack Engineer,0.5,Engineering
+E051,David Brown,Risk Manager,0.8,Risk Management
+E052,Tariq Lim,Claims Officer,0.8,Claims
+E053,Grace Vargas,Cloud Engineer,0.7,DevOps
+E054,Lucas Vargas,Process Engineer,0.9,Operations
+E055,Carla Lim,Risk Analyst,0.6,Risk Management
+E056,Quinn Ford,Data Analyst,0.6,Analytics
+E057,Wei Zhang,IAM Engineer,0.8,Cybersecurity
+E058,Priya Nunez,Fraud Investigator,0.5,Claims
+E059,Alice Taylor,Data Analyst,0.9,Analytics
+E060,Tariq Nunez,IAM Engineer,1.0,Cybersecurity
+E061,Rachel Wong,Senior Underwriter,0.8,Underwriting
+E062,Priya Zhang,Claims Officer,0.2,Claims
+E063,Nina Miller,Fraud Investigator,0.7,Claims
+E064,Grace Nunez,Junior Data Scientist,0.6,Analytics
+E065,Sam Wong,Senior Actuary,0.5,Actuarial
+E066,Mei Ali,Junior Underwriter,0.6,Underwriting
+E067,Omar Chen,Product Manager,0.6,Product
+E068,David Nunez,Junior Data Scientist,1.0,Analytics
+E069,Nina Hassan,Full Stack Engineer,0.2,Engineering
+E070,Sophie Kumar,Technical Program Manager,1.0,Product
+E071,Alice Taylor,Technical Program Manager,0.4,Product
+E072,Carla Vargas,Penetration Tester,0.9,Cybersecurity
+E073,Carla Ali,DevOps Specialist,0.7,DevOps
+E074,Mei Ford,Compliance Officer,0.5,Risk Management
+E075,Hassan Chen,IAM Engineer,0.8,Cybersecurity
+E076,Grace Smith,Business Analyst,0.8,Operations
+E077,Lucas Sharma,Risk Manager,0.6,Risk Management
+E078,Mateo Taylor,Data Analyst,0.9,Analytics
+E079,Omar Ford,Underwriting Analyst,0.7,Underwriting
+E080,Mei Brown,Penetration Tester,0.6,Cybersecurity
+E081,Mei Kumar,Senior Claims Specialist,0.9,Claims
+E082,Mei Tan,Product Manager,0.9,Product
+E083,Laura Patel,Technical Program Manager,0.3,Product
+E084,Mateo Taylor,Full Stack Engineer,0.3,Engineering
+E085,Rachel Smith,Data Engineer,0.5,Engineering
+E086,Sam Petrova,Risk Analyst,0.3,Risk Management
+E087,Isaac Patel,Product Manager,0.3,Product
+E088,Alice Johnson,Underwriting Analyst,0.6,Underwriting
+E089,Priya Ali,Product Manager,1.0,Product
+E090,Grace Petrova,Actuarial Analyst,0.5,Actuarial
+E091,Laura Miller,Principal Architect,0.3,Engineering
+E092,Nina Petrova,Data Analyst,0.3,Analytics
+E093,Priya Miller,Technical Program Manager,0.5,Product
+E094,Elena Smith,Actuarial Analyst,0.9,Actuarial
+E095,Tariq Smith,Risk Manager,0.6,Risk Management
+E096,Alice Petrova,Fraud Investigator,0.3,Claims
+E097,Wei Ford,Data Analyst,0.7,Analytics
+E098,Tariq Patel,Risk Specialist,0.7,Underwriting
+E099,Alice Brown,Technical Program Manager,0.9,Product
+E100,Hassan Smith,Junior Underwriter,0.3,Underwriting
+E101,Carla Kumar,Risk Analyst,0.9,Risk Management
+E102,Brian Brown,IAM Engineer,0.3,Cybersecurity
+E103,Suresh Vargas,Cloud Engineer,0.8,DevOps
+E104,Lucas Osei,Risk Analyst,0.8,Risk Management
+E105,Carla Kumar,Full Stack Engineer,0.5,Engineering
+E106,Grace Petrova,Analytics Specialist,0.8,Analytics
+E107,Carla Zhang,Junior Data Scientist,0.6,Analytics
+E108,Priya Sharma,Data Engineer,0.2,Engineering
+E109,Isaac Brown,IAM Engineer,1.0,Cybersecurity
+E110,Tariq Brown,Risk Manager,0.3,Risk Management
+E111,Elena Nunez,IAM Engineer,0.4,Cybersecurity
+E112,Suresh Miller,IAM Engineer,0.3,Cybersecurity
+E113,Julia Lim,Risk Analyst,0.8,Risk Management
+E114,Kenji Tan,Risk Specialist,0.3,Underwriting
+E115,Julia Patel,Analytics Specialist,0.9,Analytics
+E116,Nina Sharma,DevOps Specialist,0.5,DevOps
+E117,Brian Petrova,Product Owner,1.0,Product
+E118,Priya Sharma,Data Analyst,0.4,Analytics
+E119,Grace Sharma,Fraud Investigator,0.5,Claims
+E120,Sam Patel,Pricing Manager,0.5,Actuarial
+E121,Sam Lim,Principal Architect,0.2,Engineering
+E122,Tariq Ali,IAM Engineer,0.8,Cybersecurity
+E123,Mateo Kumar,Security Analyst,0.4,Cybersecurity
+E124,Farid Patel,Product Owner,0.9,Product
+E125,Elena Osei,Frontend Engineer,1.0,Engineering
+E126,Rachel Johnson,Security Analyst,0.8,Cybersecurity
+E127,Alice Nunez,Operations Manager,0.9,Operations
+E128,Julia Miller,DevOps Specialist,0.6,DevOps
+E129,Suresh Ali,Compliance Officer,0.5,Risk Management
+E130,Rachel Petrova,IAM Engineer,0.8,Cybersecurity
+E131,Quinn Zhang,Analytics Specialist,0.9,Analytics
+E132,Priya Sharma,Principal Architect,1.0,Engineering
+E133,Sam Petrova,Penetration Tester,0.3,Cybersecurity
+E134,Rachel Sharma,Technical Program Manager,0.5,Product
+E135,Mei Chen,Underwriting Analyst,1.0,Underwriting
+E136,Kenji Kumar,Senior Data Scientist,0.2,Analytics
+E137,Alice Miller,Business Analyst,0.8,Operations
+E138,Elena Petrova,Pricing Manager,0.6,Actuarial
+E139,Elena Petrova,Compliance Officer,0.5,Risk Management
+E140,Suresh Wong,Penetration Tester,0.4,Cybersecurity
+E141,Mateo Sharma,Senior Claims Specialist,0.9,Claims
+E142,Hassan Ford,SRE,0.7,DevOps
+E143,Brian Nunez,Underwriting Analyst,0.9,Underwriting
+E144,Laura Petrova,Security Analyst,0.3,Cybersecurity
+E145,Omar Johnson,Product Manager,0.7,Product
+E146,Kenji Brown,Business Analyst,0.7,Operations
+E147,Brian Hassan,Senior Underwriter,0.7,Underwriting
+E148,Omar Brown,Underwriting Analyst,0.6,Underwriting
+E149,Alice Johnson,Business Analyst,0.9,Operations
+E150,Elena Osei,Risk Analyst,0.6,Risk Management
+E151,Tariq Petrova,Senior Underwriter,0.6,Underwriting
+E152,Mateo Tan,Data Engineer,0.6,Engineering
+E153,Priya Tan,Actuarial Analyst,0.9,Actuarial
+E154,Carla Vargas,Risk Manager,0.2,Risk Management
+E155,Elena Vargas,Risk Analyst,0.2,Risk Management
+E156,Farid Chen,Product Manager,0.5,Product
+E157,Nina Ford,Senior Data Scientist,0.8,Analytics
+E158,Isaac Johnson,Penetration Tester,0.3,Cybersecurity
+E159,Kenji Miller,Senior Data Scientist,0.9,Analytics
+E160,Hassan Kumar,Principal Architect,1.0,Engineering
+E161,Omar Wong,Risk Manager,0.6,Risk Management
+E162,Brian Sharma,Compliance Officer,0.3,Risk Management
+E163,Sam Lim,Frontend Engineer,0.6,Engineering
+E164,Mateo Vargas,Compliance Officer,0.6,Risk Management
+E165,Omar Petrova,Risk Manager,0.5,Risk Management
+E166,Grace Patel,Security Analyst,0.5,Cybersecurity
+E167,Lucas Osei,Risk Manager,0.7,Risk Management
+E168,Rachel Johnson,Claims Analyst,0.8,Claims
+E169,Omar Ali,Cloud Engineer,0.7,DevOps
+E170,Julia Zhang,Product Owner,0.9,Product
+E171,Brian Sharma,Actuarial Analyst,0.9,Actuarial
+E172,Suresh Hassan,Pricing Manager,0.6,Actuarial
+E173,Kenji Zhang,Process Engineer,0.6,Operations
+E174,Hassan Petrova,Fraud Investigator,0.3,Claims
+E175,Brian Taylor,Claims Analyst,0.9,Claims
+E176,Quinn Hassan,Data Engineer,0.8,Engineering
+E177,Kenji Ali,Risk Manager,0.9,Risk Management
+E178,Elena Hassan,Compliance Officer,0.8,Risk Management
+E179,Tariq Chen,Claims Officer,0.6,Claims
+E180,Alice Wong,Actuarial Analyst,0.6,Actuarial
+E181,David Sharma,Data Engineer,0.5,Engineering
+E182,Sophie Smith,Technical Program Manager,0.6,Product
+E183,Brian Sharma,DevOps Specialist,0.3,DevOps
+E184,Elena Zhang,Junior Data Scientist,0.7,Analytics
+E185,Sophie Hassan,Process Engineer,0.5,Operations
+E186,Quinn Petrova,Senior Underwriter,0.9,Underwriting
+E187,Kenji Zhang,Underwriting Analyst,0.5,Underwriting
+E188,Alice Ali,Actuarial Analyst,0.3,Actuarial
+E189,Isaac Petrova,Principal Architect,0.3,Engineering
+E190,Sam Wong,Compliance Officer,0.5,Risk Management
+E191,Mateo Smith,Penetration Tester,0.9,Cybersecurity
+E192,Grace Ali,Principal Architect,0.4,Engineering
+E193,Wei Johnson,Junior Data Scientist,0.5,Analytics
+E194,Omar Ford,Technical Program Manager,0.6,Product
+E195,Farid Hassan,Frontend Engineer,0.5,Engineering
+E196,Tariq Johnson,Data Analyst,0.8,Analytics
+E197,David Hassan,Security Analyst,0.8,Cybersecurity
+E198,Wei Chen,Senior Claims Specialist,0.8,Claims
+E199,Elena Smith,Analytics Specialist,0.3,Analytics
+E200,David Sharma,SRE,0.8,DevOps
+E201,Elena Johnson,Fraud Investigator,0.8,Claims
+E202,Sam Brown,Fraud Investigator,0.8,Claims
+E203,Elena Taylor,Compliance Officer,0.4,Risk Management
+E204,Wei Johnson,Compliance Officer,0.7,Risk Management
+E205,Mateo Ali,Junior Underwriter,0.4,Underwriting
+E206,Hassan Tan,Fraud Investigator,0.8,Claims
+E207,Sophie Petrova,SRE,0.3,DevOps
+E208,Isaac Brown,Cloud Engineer,0.9,DevOps
+E209,Wei Chen,Product Manager,0.3,Product
+E210,David Chen,Pricing Manager,0.4,Actuarial
+E211,Omar Johnson,Security Analyst,0.5,Cybersecurity
+E212,Tariq Zhang,Full Stack Engineer,0.6,Engineering
+E213,Kenji Hassan,Risk Specialist,0.5,Underwriting
+E214,Brian Kumar,Data Engineer,0.6,Engineering
+E215,Farid Chen,Analytics Specialist,0.7,Analytics
+E216,Mei Vargas,Product Manager,0.3,Product
+E217,Tariq Zhang,Data Analyst,0.5,Analytics
+E218,Hassan Kumar,Operations Manager,0.4,Operations
+E219,Wei Brown,SRE,0.5,DevOps
+E220,Quinn Sharma,SRE,0.3,DevOps
+E221,Nina Brown,Senior Underwriter,0.6,Underwriting
+E222,Quinn Vargas,Pricing Manager,0.3,Actuarial
+E223,Alice Ali,Process Engineer,0.8,Operations
+E224,Julia Smith,Backend Engineer,0.5,Engineering
+E225,Wei Vargas,Operations Manager,0.5,Operations
+E226,Lucas Nunez,SRE,0.7,DevOps
+E227,Hassan Johnson,Technical Program Manager,0.9,Product
+E228,Omar Ali,Risk Specialist,0.4,Underwriting
+E229,Nina Wong,Fraud Investigator,0.7,Claims
+E230,Suresh Wong,Business Analyst,0.2,Operations
+E231,Grace Chen,Operations Manager,0.2,Operations
+E232,Sam Osei,Senior Underwriter,0.9,Underwriting
+E233,Elena Taylor,Risk Manager,0.5,Risk Management
+E234,Wei Patel,Claims Officer,0.5,Claims
+E235,Isaac Ford,Technical Program Manager,1.0,Product
+E236,Mei Patel,Cloud Engineer,0.9,DevOps
+E237,Sophie Wong,Operations Manager,0.6,Operations
+E238,Quinn Wong,Penetration Tester,0.7,Cybersecurity
+E239,Grace Zhang,Senior Actuary,0.9,Actuarial
+E240,David Sharma,Risk Specialist,0.7,Underwriting
+E241,Farid Vargas,Product Owner,0.7,Product
+E242,Farid Ford,Analytics Specialist,0.7,Analytics
+E243,Laura Smith,Actuarial Analyst,0.4,Actuarial
+E244,Farid Ali,Underwriting Analyst,0.7,Underwriting
+E245,Suresh Lim,Risk Analyst,0.9,Risk Management
+E246,Suresh Wong,Underwriting Analyst,1.0,Underwriting
+E247,Alice Brown,Technical Program Manager,0.4,Product
+E248,Suresh Tan,SRE,0.5,DevOps
+E249,Quinn Lim,SRE,1.0,DevOps
+E250,Wei Johnson,DevOps Specialist,0.3,DevOps

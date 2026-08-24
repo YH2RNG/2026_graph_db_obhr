@@ -21,3 +21,827 @@ E007,Python,3
 E007,React,5
 E008,SQL,2
 E008,Python,2
+E009,Kubernetes,3
+E009,Python,5
+E010,Terraform,1
+E010,AWS,1
+E010,Linux,1
+E010,CI/CD,5
+E011,Probability Theory,4
+E011,SQL,4
+E011,Excel,3
+E011,Actuarial Modeling,2
+E012,Claims,4
+E012,Reinsurance,3
+E012,Underwriting Domain,5
+E012,Policy Analysis,1
+E012,SQL,5
+E013,Risk Modeling,2
+E013,Excel,1
+E013,Audit,5
+E014,Audit,5
+E014,Risk Assessment,2
+E014,Risk Modeling,5
+E015,Business Analysis,4
+E015,Change Management,3
+E015,Excel,2
+E015,Project Management,3
+E015,Go,2
+E016,SQL,2
+E016,User Research,4
+E016,Jira,1
+E016,Product Strategy,4
+E016,React,5
+E017,Risk Modeling,3
+E017,Reinsurance,2
+E017,Excel,2
+E017,Actuarial Modeling,3
+E018,Policy Analysis,5
+E018,Claims Processing,1
+E018,Claims,5
+E018,Fraud Review,5
+E018,Underwriting Domain,4
+E019,Python,5
+E019,AWS,1
+E020,Policy Analysis,5
+E020,Reinsurance,1
+E020,Excel,1
+E021,Fraud Review,3
+E021,Policy Analysis,2
+E021,Customer Resolution,5
+E022,Underwriting Domain,3
+E022,Policy Analysis,5
+E022,Kubernetes,2
+E023,Docker,3
+E023,CI/CD,5
+E024,SQL,2
+E024,Product Strategy,3
+E024,Agile,5
+E025,Penetration Testing,3
+E025,Network Security,2
+E025,R,2
+E026,Risk Assessment,1
+E026,Network Security,1
+E026,Python,4
+E026,Roadmapping,5
+E027,Java,1
+E027,Node.js,1
+E027,Docker,5
+E027,R,3
+E028,Agile,2
+E028,SQL,2
+E028,Jira,5
+E028,Roadmapping,4
+E028,SAS,5
+E029,IAM,3
+E029,Penetration Testing,2
+E030,JavaScript,4
+E030,Docker,1
+E030,PostgreSQL,3
+E030,Python,3
+E030,PyTorch,1
+E031,Go,2
+E031,GraphQL,2
+E031,Terraform,3
+E032,Agile,2
+E032,Roadmapping,5
+E032,Customer Resolution,3
+E033,Python,5
+E033,Network Security,3
+E033,Kubernetes,3
+E034,React,4
+E034,Python,4
+E034,GraphQL,4
+E035,Change Management,2
+E035,Excel,1
+E035,Process Optimization,2
+E036,Process Optimization,4
+E036,Project Management,3
+E036,Business Analysis,3
+E036,Change Management,4
+E036,Customer Resolution,5
+E037,Risk Assessment,3
+E037,Penetration Testing,3
+E037,Network Security,2
+E037,Cybersecurity,2
+E038,Customer Resolution,5
+E038,Claims,5
+E038,Policy Analysis,3
+E039,PyTorch,3
+E039,Tableau,4
+E039,Apache Spark,3
+E039,Process Optimization,1
+E040,Penetration Testing,5
+E040,Python,3
+E040,Policy Analysis,1
+E041,Agile,1
+E041,SQL,1
+E042,R,5
+E042,Probability Theory,4
+E043,Process Optimization,1
+E043,Change Management,4
+E043,LightGBM,4
+E044,Python,2
+E044,CI/CD,3
+E045,Probability Theory,3
+E045,Actuarial Modeling,5
+E046,Java,4
+E046,React,4
+E047,Process Optimization,1
+E047,Project Management,1
+E048,Terraform,2
+E048,AWS,2
+E049,Tableau,1
+E049,PyTorch,1
+E049,NLP,2
+E050,Go,4
+E050,Python,2
+E050,Node.js,3
+E051,Compliance,4
+E051,Audit,5
+E051,Risk Assessment,5
+E051,GraphQL,5
+E052,Claims Processing,1
+E052,Excel,3
+E052,Customer Resolution,3
+E052,Fraud Review,4
+E052,Process Optimization,2
+E053,Terraform,4
+E053,Kubernetes,1
+E053,Python,5
+E053,Docker,2
+E054,Change Management,2
+E054,Project Management,1
+E055,Risk Modeling,4
+E055,Audit,2
+E055,Compliance,2
+E055,Excel,4
+E056,PyTorch,5
+E056,Python,1
+E056,NLP,3
+E057,Cybersecurity,5
+E057,IAM,5
+E057,Python,5
+E058,Customer Resolution,1
+E058,Fraud Review,4
+E059,PyTorch,4
+E059,Apache Spark,4
+E059,Machine Learning,5
+E059,AWS,3
+E060,Penetration Testing,5
+E060,Risk Assessment,4
+E060,Python,3
+E060,AWS,4
+E061,Claims,4
+E061,Risk Modeling,5
+E061,Process Optimization,1
+E062,Claims Processing,5
+E062,Fraud Review,4
+E063,Customer Resolution,1
+E063,Policy Analysis,3
+E063,Claims,5
+E063,Medical Underwriting,5
+E064,LightGBM,2
+E064,PyTorch,1
+E064,NLP,2
+E064,Machine Learning,5
+E064,React,1
+E065,R,5
+E065,Excel,4
+E065,SQL,2
+E065,Probability Theory,2
+E066,Excel,2
+E066,Policy Analysis,1
+E066,Reinsurance,2
+E066,Risk Modeling,3
+E067,Roadmapping,1
+E067,Product Strategy,4
+E067,Agile,3
+E067,PyTorch,1
+E068,Machine Learning,4
+E068,LightGBM,2
+E068,NLP,2
+E069,Java,2
+E069,Kubernetes,5
+E069,JavaScript,4
+E069,Apache Spark,3
+E070,SQL,3
+E070,Roadmapping,1
+E070,Product Strategy,1
+E071,SQL,1
+E071,Jira,1
+E071,Medical Underwriting,1
+E072,Risk Assessment,2
+E072,Cybersecurity,2
+E072,Risk Modeling,1
+E073,Terraform,4
+E073,AWS,5
+E073,Kubernetes,2
+E073,Python,5
+E074,Compliance,2
+E074,Risk Assessment,4
+E074,Risk Modeling,3
+E074,Audit,3
+E074,Business Analysis,5
+E075,Network Security,4
+E075,Cybersecurity,5
+E075,Terraform,5
+E076,Change Management,4
+E076,Process Optimization,3
+E076,Business Analysis,5
+E076,User Research,4
+E077,Risk Assessment,5
+E077,Risk Modeling,4
+E077,Audit,2
+E077,Excel,1
+E078,MLOps,1
+E078,SQL,4
+E078,NLP,5
+E078,Apache Spark,2
+E079,Policy Analysis,2
+E079,Excel,2
+E079,Underwriting Domain,1
+E079,Claims,5
+E080,Penetration Testing,3
+E080,Python,4
+E080,Risk Assessment,4
+E081,Customer Resolution,2
+E081,Policy Analysis,5
+E081,Claims,1
+E081,Excel,3
+E082,Product Strategy,3
+E082,Roadmapping,4
+E082,User Research,3
+E083,Roadmapping,3
+E083,User Research,5
+E083,Product Strategy,2
+E084,Go,3
+E084,Java,4
+E084,JavaScript,2
+E084,Kubernetes,2
+E085,Java,4
+E085,PostgreSQL,5
+E085,Node.js,1
+E085,Docker,4
+E086,Audit,2
+E086,Compliance,3
+E086,Risk Modeling,4
+E087,Agile,1
+E087,SQL,3
+E087,Actuarial Modeling,2
+E088,Medical Underwriting,1
+E088,Risk Modeling,2
+E088,Underwriting Domain,1
+E088,Claims,4
+E088,Roadmapping,1
+E089,Agile,4
+E089,User Research,4
+E089,Product Strategy,1
+E089,Roadmapping,1
+E090,R,1
+E090,Actuarial Modeling,5
+E090,Probability Theory,4
+E090,Node.js,4
+E091,Kubernetes,1
+E091,Node.js,3
+E091,GraphQL,3
+E091,Claims,4
+E092,Tableau,4
+E092,Python,2
+E092,Apache Spark,4
+E092,Process Optimization,1
+E093,Product Strategy,3
+E093,SQL,4
+E093,Roadmapping,1
+E093,NLP,5
+E094,R,2
+E094,Excel,1
+E094,SQL,2
+E094,Probability Theory,1
+E094,Go,5
+E095,Audit,5
+E095,Compliance,4
+E095,Risk Modeling,3
+E096,Claims,2
+E096,Fraud Review,4
+E096,Policy Analysis,1
+E096,Customer Resolution,4
+E097,Python,3
+E097,LightGBM,5
+E097,GraphQL,3
+E098,Reinsurance,1
+E098,Excel,3
+E098,Risk Modeling,1
+E099,Jira,4
+E099,Roadmapping,1
+E099,User Research,4
+E099,Product Strategy,4
+E100,Risk Modeling,2
+E100,Claims,5
+E100,Policy Analysis,4
+E100,Reinsurance,5
+E100,Product Strategy,3
+E101,Risk Assessment,5
+E101,Audit,5
+E101,Compliance,2
+E101,Excel,3
+E102,Cybersecurity,5
+E102,Penetration Testing,1
+E103,Python,4
+E103,AWS,1
+E103,Risk Assessment,3
+E104,Compliance,2
+E104,Risk Assessment,4
+E104,User Research,2
+E105,PostgreSQL,1
+E105,GraphQL,1
+E105,Node.js,1
+E105,SQL,1
+E106,SQL,3
+E106,Databricks,1
+E106,Policy Analysis,1
+E107,Tableau,3
+E107,Machine Learning,1
+E107,Databricks,5
+E107,LightGBM,3
+E108,PostgreSQL,3
+E108,Docker,3
+E108,Node.js,4
+E108,Kubernetes,3
+E109,Penetration Testing,4
+E109,IAM,1
+E109,Risk Assessment,1
+E109,Cybersecurity,1
+E109,Claims Processing,2
+E110,Excel,1
+E110,Audit,1
+E110,Risk Assessment,1
+E110,Risk Modeling,2
+E110,Databricks,2
+E111,Cybersecurity,5
+E111,Network Security,5
+E111,IAM,4
+E112,Penetration Testing,1
+E112,Python,1
+E112,Cybersecurity,3
+E113,Risk Modeling,4
+E113,Audit,5
+E113,Risk Assessment,4
+E113,NLP,3
+E114,Reinsurance,1
+E114,Policy Analysis,2
+E114,Excel,5
+E114,Customer Resolution,5
+E115,Python,4
+E115,PyTorch,5
+E115,Machine Learning,5
+E115,JavaScript,2
+E116,Linux,4
+E116,Kubernetes,5
+E116,Docker,3
+E117,User Research,5
+E117,Jira,4
+E118,Databricks,3
+E118,SQL,2
+E118,PyTorch,2
+E118,MLOps,3
+E119,Claims,1
+E119,Claims Processing,5
+E119,Actuarial Modeling,1
+E120,R,1
+E120,Actuarial Modeling,2
+E120,Excel,5
+E120,Databricks,1
+E121,Go,3
+E121,Python,2
+E121,PostgreSQL,5
+E121,JavaScript,5
+E121,Claims Processing,5
+E122,Network Security,4
+E122,IAM,5
+E122,Cybersecurity,3
+E123,Cybersecurity,3
+E123,IAM,4
+E123,Go,4
+E124,SQL,5
+E124,Product Strategy,4
+E124,Jira,3
+E124,User Research,5
+E125,React,1
+E125,Node.js,4
+E125,Kubernetes,5
+E125,Compliance,1
+E126,Network Security,4
+E126,Cybersecurity,3
+E126,Roadmapping,1
+E127,Project Management,5
+E127,Excel,3
+E127,Business Analysis,1
+E128,Terraform,5
+E128,AWS,3
+E128,Kubernetes,2
+E129,Audit,4
+E129,Excel,1
+E129,Risk Assessment,5
+E129,Risk Modeling,2
+E130,IAM,1
+E130,Cybersecurity,1
+E130,PostgreSQL,4
+E131,Apache Spark,5
+E131,Machine Learning,4
+E131,SQL,2
+E131,Probability Theory,4
+E132,GraphQL,5
+E132,React,4
+E132,Go,3
+E132,Python,4
+E133,Python,3
+E133,Risk Assessment,2
+E133,Penetration Testing,3
+E134,Roadmapping,5
+E134,Agile,2
+E134,Product Strategy,5
+E134,Jira,3
+E135,Policy Analysis,1
+E135,Reinsurance,5
+E135,Excel,1
+E135,Risk Modeling,1
+E135,Customer Resolution,2
+E136,Machine Learning,1
+E136,SQL,1
+E136,React,1
+E137,Project Management,1
+E137,Business Analysis,2
+E137,Change Management,2
+E138,R,4
+E138,Excel,3
+E138,SAS,2
+E139,Excel,5
+E139,Compliance,4
+E139,Risk Assessment,2
+E139,Audit,4
+E140,Cybersecurity,5
+E140,Risk Assessment,1
+E140,Network Security,2
+E140,MLOps,4
+E141,Claims,2
+E141,Policy Analysis,4
+E141,Customer Resolution,3
+E141,Penetration Testing,4
+E142,CI/CD,2
+E142,Python,4
+E142,Terraform,4
+E142,Linux,1
+E142,Customer Resolution,4
+E143,Reinsurance,3
+E143,Risk Modeling,5
+E144,Penetration Testing,5
+E144,Cybersecurity,4
+E144,Python,3
+E144,Risk Assessment,5
+E145,SQL,1
+E145,User Research,5
+E145,Agile,5
+E145,Excel,5
+E146,Process Optimization,3
+E146,Project Management,5
+E146,Business Analysis,1
+E147,Medical Underwriting,5
+E147,Risk Modeling,3
+E147,Claims,5
+E147,Reinsurance,4
+E148,Policy Analysis,3
+E148,Reinsurance,2
+E149,Excel,3
+E149,Project Management,4
+E149,Process Optimization,4
+E149,Change Management,2
+E150,Risk Assessment,4
+E150,Risk Modeling,2
+E150,PostgreSQL,1
+E151,Medical Underwriting,1
+E151,Excel,5
+E151,Underwriting Domain,4
+E151,Risk Modeling,3
+E151,JavaScript,3
+E152,Node.js,4
+E152,GraphQL,4
+E152,Go,1
+E152,PostgreSQL,3
+E153,SAS,4
+E153,Excel,4
+E153,Probability Theory,4
+E154,Compliance,1
+E154,Excel,3
+E155,Risk Assessment,4
+E155,Excel,5
+E155,Compliance,3
+E155,Audit,3
+E156,User Research,2
+E156,SQL,1
+E156,Agile,3
+E157,NLP,3
+E157,LightGBM,4
+E157,Databricks,1
+E157,Claims,4
+E158,IAM,1
+E158,Network Security,4
+E158,Risk Assessment,1
+E158,Cybersecurity,3
+E159,Apache Spark,1
+E159,Machine Learning,5
+E159,Actuarial Modeling,1
+E160,PostgreSQL,5
+E160,GraphQL,5
+E160,Java,4
+E160,React,5
+E161,Compliance,1
+E161,Risk Modeling,4
+E161,Audit,3
+E161,Risk Assessment,1
+E162,Compliance,4
+E162,Risk Modeling,4
+E162,Audit,1
+E163,PostgreSQL,4
+E163,Docker,4
+E163,Python,4
+E163,Java,4
+E163,CI/CD,5
+E164,Risk Modeling,1
+E164,Risk Assessment,2
+E164,Audit,1
+E164,Compliance,5
+E164,AWS,4
+E165,Risk Assessment,1
+E165,Audit,5
+E165,Excel,5
+E166,Python,5
+E166,Network Security,5
+E167,Risk Modeling,4
+E167,Excel,1
+E167,Audit,2
+E167,IAM,5
+E168,Excel,5
+E168,Policy Analysis,1
+E169,Docker,3
+E169,Python,3
+E169,Cybersecurity,3
+E170,Product Strategy,5
+E170,User Research,4
+E171,Probability Theory,1
+E171,Excel,3
+E171,Change Management,5
+E172,Probability Theory,4
+E172,Actuarial Modeling,2
+E172,SQL,5
+E172,SAS,3
+E172,Penetration Testing,4
+E173,Project Management,2
+E173,Change Management,5
+E174,Customer Resolution,2
+E174,Claims Processing,3
+E175,Customer Resolution,2
+E175,Fraud Review,5
+E175,Policy Analysis,3
+E175,User Research,2
+E176,Go,1
+E176,Node.js,1
+E177,Risk Modeling,3
+E177,Audit,5
+E177,Compliance,1
+E178,Risk Assessment,4
+E178,Risk Modeling,1
+E178,Machine Learning,3
+E179,Excel,4
+E179,Policy Analysis,5
+E179,Customer Resolution,4
+E180,SAS,2
+E180,SQL,4
+E181,Kubernetes,1
+E181,PostgreSQL,5
+E181,Go,2
+E181,Docker,5
+E182,Product Strategy,3
+E182,User Research,3
+E182,Agile,2
+E183,Python,5
+E183,Terraform,2
+E183,CI/CD,5
+E183,Kubernetes,5
+E184,PyTorch,3
+E184,Tableau,4
+E184,Python,1
+E185,Excel,2
+E185,Project Management,5
+E186,Underwriting Domain,3
+E186,Excel,2
+E186,Claims,1
+E187,Claims,1
+E187,Underwriting Domain,4
+E188,Excel,3
+E188,SAS,5
+E188,Probability Theory,1
+E188,R,3
+E189,JavaScript,1
+E189,Docker,5
+E189,GraphQL,4
+E190,Compliance,5
+E190,Risk Assessment,4
+E190,Excel,5
+E191,Risk Assessment,2
+E191,Network Security,4
+E191,Python,1
+E192,React,3
+E192,Python,3
+E192,GraphQL,1
+E192,Docker,3
+E193,NLP,5
+E193,PyTorch,3
+E193,LightGBM,1
+E193,Apache Spark,4
+E194,Roadmapping,3
+E194,User Research,3
+E195,Python,5
+E195,JavaScript,4
+E196,LightGBM,3
+E196,MLOps,1
+E196,Machine Learning,4
+E196,PyTorch,1
+E197,IAM,4
+E197,Network Security,3
+E197,AWS,2
+E198,Excel,3
+E198,Claims,3
+E198,Policy Analysis,3
+E198,Customer Resolution,4
+E198,Network Security,5
+E199,Apache Spark,4
+E199,MLOps,2
+E200,Linux,3
+E200,Kubernetes,5
+E200,AWS,5
+E200,Databricks,1
+E201,Fraud Review,1
+E201,Claims,1
+E202,Excel,2
+E202,Claims,4
+E202,Policy Analysis,4
+E202,Tableau,5
+E203,Compliance,2
+E203,Audit,2
+E203,Risk Modeling,2
+E203,Risk Assessment,3
+E203,Customer Resolution,1
+E204,Excel,1
+E204,Compliance,2
+E204,Go,1
+E205,Risk Modeling,1
+E205,Claims,3
+E205,Policy Analysis,3
+E206,Excel,1
+E206,Claims Processing,4
+E206,GraphQL,3
+E207,AWS,5
+E207,CI/CD,5
+E207,Claims Processing,3
+E208,Python,1
+E208,Docker,5
+E208,NLP,4
+E209,Jira,4
+E209,SQL,1
+E209,User Research,3
+E209,Agile,2
+E210,SAS,5
+E210,SQL,5
+E210,Probability Theory,4
+E211,IAM,1
+E211,Penetration Testing,4
+E211,Risk Assessment,5
+E211,Python,5
+E211,JavaScript,5
+E212,Python,4
+E212,Node.js,1
+E212,React,4
+E213,Claims,2
+E213,Medical Underwriting,5
+E214,PostgreSQL,3
+E214,Kubernetes,1
+E214,Docker,4
+E214,JavaScript,4
+E215,Apache Spark,1
+E215,Databricks,4
+E216,SQL,1
+E216,Jira,2
+E216,Agile,5
+E216,NLP,5
+E217,Databricks,4
+E217,Apache Spark,3
+E217,CI/CD,1
+E218,Business Analysis,3
+E218,Excel,4
+E218,Change Management,3
+E218,Project Management,5
+E219,Python,4
+E219,AWS,2
+E220,Linux,1
+E220,Python,1
+E220,AWS,3
+E221,Risk Modeling,3
+E221,Policy Analysis,3
+E221,Medical Underwriting,5
+E222,SAS,4
+E222,R,4
+E223,Change Management,5
+E223,Project Management,4
+E224,GraphQL,5
+E224,JavaScript,5
+E225,Process Optimization,3
+E225,Project Management,5
+E225,Business Analysis,4
+E226,Docker,4
+E226,Linux,4
+E227,Jira,4
+E227,User Research,3
+E227,SQL,5
+E228,Underwriting Domain,3
+E228,Reinsurance,5
+E228,Medical Underwriting,2
+E229,Policy Analysis,2
+E229,Customer Resolution,4
+E229,Cybersecurity,1
+E230,Change Management,1
+E230,Business Analysis,5
+E230,Excel,2
+E230,Project Management,4
+E230,Reinsurance,5
+E231,Business Analysis,3
+E231,Change Management,5
+E231,Excel,3
+E232,Reinsurance,2
+E232,Claims,3
+E232,MLOps,1
+E233,Compliance,5
+E233,Excel,3
+E234,Customer Resolution,5
+E234,Excel,4
+E234,Policy Analysis,5
+E234,Fraud Review,3
+E234,Underwriting Domain,2
+E235,Roadmapping,2
+E235,SQL,3
+E235,Jira,3
+E236,AWS,1
+E236,Linux,5
+E236,Risk Assessment,4
+E237,Excel,2
+E237,Process Optimization,3
+E238,Network Security,5
+E238,Cybersecurity,5
+E238,Risk Assessment,4
+E238,IAM,2
+E238,PyTorch,4
+E239,Actuarial Modeling,3
+E239,Probability Theory,4
+E239,SQL,1
+E239,R,3
+E240,Claims,5
+E240,Excel,4
+E240,Reinsurance,2
+E240,PyTorch,5
+E241,Jira,4
+E241,SQL,5
+E241,Agile,5
+E242,SQL,5
+E242,Databricks,5
+E242,LightGBM,4
+E242,Machine Learning,3
+E242,PyTorch,3
+E243,Actuarial Modeling,1
+E243,R,5
+E243,SAS,5
+E243,Roadmapping,2
+E244,Claims,3
+E244,Excel,4
+E244,Risk Modeling,5
+E245,Risk Modeling,2
+E245,Compliance,2
+E245,Risk Assessment,3
+E246,Excel,1
+E246,Claims,1
+E246,Risk Modeling,4
+E247,SQL,3
+E247,User Research,4
+E247,Product Strategy,1
+E247,Jira,1
+E247,LightGBM,2
+E248,CI/CD,2
+E248,Docker,3
+E248,Terraform,1
+E248,Linux,5
+E248,Fraud Review,1
+E249,Docker,1
+E249,AWS,4
+E250,Terraform,4
+E250,Python,2
+E250,Docker,1
+E250,AWS,3
