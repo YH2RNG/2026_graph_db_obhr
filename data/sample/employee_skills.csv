@@ -1,0 +1,23 @@
+emp_id,skill_name,proficiency
+E001,Python,5
+E001,Machine Learning,5
+E001,SQL,4
+E002,SQL,4
+E002,Python,3
+E003,Python,4
+E003,Machine Learning,4
+E003,MLOps,3
+E004,Underwriting Domain,5
+E004,Claims,4
+E004,Excel,3
+E005,Underwriting Domain,5
+E005,Claims,5
+E005,Risk Modeling,4
+E006,Python,4
+E006,Java,4
+E006,Kubernetes,3
+E007,JavaScript,5
+E007,Python,3
+E007,React,5
+E008,SQL,2
+E008,Python,2

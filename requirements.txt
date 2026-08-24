@@ -1,0 +1,6 @@
+neo4j>=5.20.0
+pandas>=2.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.7
+python-dotenv>=1.0.1
+pytest>=8.2.0

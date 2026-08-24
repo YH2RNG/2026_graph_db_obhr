@@ -1,0 +1,9 @@
+emp_id,name,title,fte_available,department
+E001,Alice Chen,Senior Data Scientist,0.6,Analytics
+E002,Brian Ford,Data Analyst,0.8,Analytics
+E003,Carla Nunez,ML Engineer,0.4,Analytics
+E004,David Osei,Underwriting Analyst,0.5,Underwriting
+E005,Elena Petrova,Senior Underwriter,0.3,Underwriting
+E006,Farid Hassan,Backend Engineer,0.7,Engineering
+E007,Grace Lim,Full Stack Engineer,0.9,Engineering
+E008,Hassan Ali,Junior Data Analyst,1.0,Analytics
