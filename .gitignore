@@ -1,1 +1,14 @@
+# Security & Credentials
 .env
+
+# Dependencies
+.venv/
+
+# Data & Large Files (ML / Databases)
+*.parquet
+*.7z
+*.zip
+*.tar.gz
+*.csv
+*.sqlite
+*.db
